@@ -562,18 +562,18 @@ function initCVDownloadTracking() {
             if (!DISCORD_WEBHOOK_URL) return; // Si no hay webhook configurado, no hace nada
 
             const payload = {
-                username: "jorgez.tech Bot",
-                avatar_url: "https://jorgez.tech/img/logo2.png",
+                username: "Jorge Zuta Bot",
+                avatar_url: "https://jorgezuta.vercel.app/img/logo2.png",
                 embeds: [{
                     title: "📄 ¡Descarga de CV Registrada!",
-                    description: "Un visitante ha hecho clic en descargar tu CV desde tu portafolio.",
+                    description: "Un visitante ha hecho clic en descargar tu CV desde tu sitio web.",
                     color: 18347, // Color Azul Cobalto (#0047AB) en formato decimal
                     fields: [
                         { name: "Fecha y Hora", value: new Date().toLocaleString('es-CL'), inline: true },
                         { name: "Dispositivo", value: /Mobi|Android/i.test(navigator.userAgent) ? 'Móvil' : 'Desktop', inline: true },
                         { name: "Origen", value: window.location.href, inline: false }
                     ],
-                    footer: { text: "jorgez.tech · Portafolio Profesional" }
+                    footer: { text: "Jorge Zuta · Sitio Web" }
                 }]
             };
 
