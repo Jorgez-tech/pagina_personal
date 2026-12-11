@@ -5,9 +5,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description"
-        content="Portfolio profesional de Jorge Zuta - Desarrollador Backend con foco en C#/.NET y Python/Django.">
+        content="Creo sitios web sencillos, rápidos y fáciles de mantener para emprendedores y negocios locales en Chile, pensados para atraer nuevos clientes.">
     <meta name="keywords"
-        content="desarrollador backend, c#, .net, django, jorge zuta, portfolio, programador, chile, arquitectura de software">
+        content="sitios web para emprendedores, paginas web pymes chile, catalogo online, landing page negocios locales, jorge zuta, santiago chile">
     <meta name="author" content="Jorge Zuta">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://jorgez-tech.github.io/pagina_personal/">
@@ -15,12 +15,12 @@
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://jorgez-tech.github.io/pagina_personal/">
-    <meta property="og:title" content="Jorge Zuta - Desarrollador Backend">
+    <meta property="og:title" content="Jorge Zuta | Sitios Web para Emprendedores y Negocios">
     <meta property="og:description"
-        content="Portfolio profesional de Jorge Zuta con foco en C#/.NET y Django, diseño de sistemas claros y documentación como parte del código.">
+        content="Ayudo a emprendedores y negocios locales en Chile a tener presencia en internet con sitios claros, rápidos y fáciles de mantener.">
     <meta property="og:image" content="https://jorgez-tech.github.io/pagina_personal/img/og-image.jpg">
 
-    <title>Jorge Zuta | Desarrollador Backend</title>
+    <title>Jorge Zuta | Sitios Web para Emprendedores y Negocios</title>
 
     <!-- Favicon Institucional Aprobado (H-02) -->
     <link rel="icon" type="image/png" sizes="64x64" href="img/favicon-logo.png">
@@ -31,15 +31,18 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap"
-        rel="stylesheet">
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap">
 
-    <!-- Font Awesome -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Font Awesome (Carga asíncrona no bloqueante) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+        media="print" onload="this.media='all'">
+    <noscript>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    </noscript>
 
     <!-- Custom CSS -->
-    <link rel="stylesheet" href="css/style.css?v=1.2">
+    <link rel="stylesheet" href="css/style.css?v=1.3">
 </head>
 
 <body>
@@ -51,21 +54,24 @@
         <div class="container">
             <div class="nav-brand">
                 <a href="#home">
-                    <img src="img/logo2.png" alt="Jorge Zuta" class="brand-logo" width="36" height="36">
-                    <span class="brand-text">&lt; Jorge Zuta /&gt;</span>
+                    <picture>
+                        <source srcset="img/logo2.webp" type="image/webp">
+                        <img src="img/logo2.png" alt="Jorge Zuta" class="brand-logo" width="36" height="36">
+                    </picture>
+                    <span class="brand-text">Jorge Zuta</span>
                 </a>
             </div>
 
             <div class="nav-menu" id="navMenu">
                 <ul class="nav-list">
                     <li><a href="#home" class="nav-link active">Inicio</a></li>
-                    <li><a href="#about" class="nav-link">Sobre Mí</a></li>
-                    <li><a href="#skills" class="nav-link">Habilidades</a></li>
-                    <li><a href="#projects" class="nav-link">Proyectos</a></li>
-                    <li><a href="#experience" class="nav-link">Experiencia</a></li>
+                    <li><a href="#services" class="nav-link">Qué ofrezco</a></li>
+                    <li><a href="#projects" class="nav-link">Ejemplos</a></li>
+                    <li><a href="#process" class="nav-link">Cómo trabajo</a></li>
+                    <li><a href="#about" class="nav-link">Sobre mí</a></li>
                     <li><a href="#contact" class="nav-link">Contacto</a></li>
                 </ul>
-                <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                <button class="theme-toggle" id="themeToggle" aria-label="Cambiar tema claro u oscuro">
                     <i class="fas fa-moon"></i>
                 </button>
             </div>
@@ -86,55 +92,55 @@
             <div class="hero-particles" id="particles"></div>
             <div class="container">
                 <div class="hero-content" data-aos="fade-up">
-                    <p class="hero-greeting">Desarrollador Backend | Full Stack </p>
-                    <h1 class="hero-title">Jorge Zuta</h1>
+                    <p class="hero-greeting">Sitios web para emprendedores y negocios en Chile</p>
+                    <h1 class="hero-title">Haz visible tu negocio en internet y convierte visitas en clientes</h1>
                     <h2 class="hero-subtitle">
-                        <span class="typing-text">Desarrollador Backend</span>
+                        <span class="typing-text">Tu negocio visible en Google</span>
                     </h2>
                     <p class="hero-description">
-                        Desarrollador Backend &amp; Full Stack enfocado en C#/.NET, Python y diseño de arquitecturas
-                        REST robustas. Integro asistentes de Inteligencia Artificial para acelerar testing y calidad,
-                        construyendo software mantenible y seguro.
+                        Ayudo a emprendedores, pymes y negocios locales a tener una página web clara, rápida y pensada
+                        para el celular. Sin complicaciones técnicas ni cobros mensuales excesivos: lista para mostrar
+                        lo que haces y empezar a recibir consultas.
                     </p>
                     <div class="hero-buttons">
                         <a href="#contact" class="btn btn-primary">
-                            <i class="fas fa-envelope"></i> Contactar
+                            <i class="fas fa-comments"></i> Conversemos tu proyecto
                         </a>
-                        <a href="#projects" class="btn btn-secondary">
-                            <i class="fas fa-briefcase"></i> Ver Proyectos
-                        </a>
-                        <a href="docs/CV%20-%20Jorge%20Zuta%20_%20Backend%20%26%20Full%20Stack%20Developer.pdf" download="CV - Jorge Zuta _ Backend &amp; Full Stack Developer.pdf" class="btn btn-outline">
-                            <i class="fas fa-download"></i> Descargar CV
+                        <a href="#projects" class="btn btn-outline">
+                            <i class="fas fa-images"></i> Ver ejemplos reales
                         </a>
                     </div>
                     <div class="hero-social">
-                        <a href="https://github.com/jorgez-tech" target="_blank" rel="noopener noreferrer"
-                            aria-label="GitHub">
-                            <i class="fab fa-github"></i>
-                        </a>
-                        <a href="https://www.linkedin.com/in/jorge-zuta-23b380152/" target="_blank"
-                            rel="noopener noreferrer" aria-label="LinkedIn">
-                            <i class="fab fa-linkedin"></i>
-                        </a>
-                        <a href="https://wa.me/56992251118?text=Hola%20Jorge,%20vi%20tu%20perfil%20profesional%20y%20me%20gustar%C3%ADa%20conversar."
-                            target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+                        <a href="https://wa.me/56992251118?text=Hola%20Jorge,%20vi%20tu%20p%C3%A1gina%20y%20me%20gustar%C3%ADa%20conversar%20sobre%20un%20sitio%20web%20para%20mi%20negocio."
+                            target="_blank" rel="noopener noreferrer" aria-label="Contactar a Jorge Zuta por WhatsApp">
                             <i class="fab fa-whatsapp"></i>
                         </a>
-                        <a href="mailto:jzuta309@gmail.com" aria-label="Email">
+                        <a href="mailto:jzuta309@gmail.com" aria-label="Enviar correo electrónico a Jorge Zuta">
                             <i class="fas fa-envelope"></i>
+                        </a>
+                        <a href="https://www.instagram.com/jorgezuta/" target="_blank" rel="noopener noreferrer"
+                            aria-label="Perfil de Instagram de Jorge Zuta">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/in/jorge-zuta-23b380152/" target="_blank"
+                            rel="noopener noreferrer" aria-label="Perfil de LinkedIn de Jorge Zuta">
+                            <i class="fab fa-linkedin"></i>
                         </a>
                     </div>
                 </div>
                 <div class="hero-image" data-aos="fade-left" data-aos-delay="200">
                     <div class="image-wrapper">
-                        <img src="img/foto_ejecutivo.jpg" alt="Jorge Zuta - Desarrollador Backend" width="585"
-                            height="1024" fetchpriority="high">
+                        <picture>
+                            <source srcset="img/foto_ejecutivo.webp" type="image/webp">
+                            <img src="img/foto_ejecutivo.jpg" alt="Jorge Zuta - Creación de sitios web para negocios"
+                                width="585" height="1024" fetchpriority="high">
+                        </picture>
                         <div class="image-decoration"></div>
                     </div>
                 </div>
             </div>
             <div class="scroll-indicator">
-                <a href="#about" aria-label="Ir a la sección Sobre Mí">
+                <a href="#services" aria-label="Ir a la sección Qué ofrezco">
                     <div class="mouse">
                         <div class="wheel"></div>
                     </div>
@@ -142,17 +148,395 @@
             </div>
         </section>
 
-        <!-- About Section -->
+        <!-- Services Section (Qué ofrezco) -->
+        <section id="services" class="services section section-dark">
+            <div class="container">
+                <div class="section-header" data-aos="fade-up">
+                    <p class="section-subtitle">Soluciones claras</p>
+                    <h2 class="section-title">Qué ofrezco</h2>
+                    <p class="section-description">
+                        Opciones simples y concretas según lo que necesita tu negocio hoy, sin pagar por funciones que
+                        no vas a usar.
+                    </p>
+                </div>
+
+                <div class="services-grid">
+                    <!-- Servicio 1 -->
+                    <article class="service-card" data-aos="fade-up" data-aos-delay="0">
+                        <div class="category-icon">
+                            <i class="fas fa-store"></i>
+                        </div>
+                        <h3>Página de Presentación</h3>
+                        <p class="service-subtitle">Landing Page para servicios y negocios locales</p>
+                        <p class="service-description">
+                            Ideal para profesionales, oficios y locales que necesitan mostrar qué hacen, dónde están
+                            ubicados, sus horarios y facilitar que nuevos clientes los contacten.
+                        </p>
+                        <ul class="service-features">
+                            <li><i class="fas fa-check"></i> Diseño pensado para verse bien en el celular</li>
+                            <li><i class="fas fa-check"></i> Preparada para aparecer en Google</li>
+                            <li><i class="fas fa-check"></i> Canales de contacto claros y directos</li>
+                        </ul>
+                        <a href="#contact" class="service-cta">
+                            Consultar esta opción <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </article>
+
+                    <!-- Servicio 2 -->
+                    <article class="service-card service-card-featured" data-aos="fade-up" data-aos-delay="100">
+                        <span class="service-badge">Más solicitado</span>
+                        <div class="category-icon">
+                            <i class="fas fa-shopping-bag"></i>
+                        </div>
+                        <h3>Catálogo Simple Online</h3>
+                        <p class="service-subtitle">Vende tus productos sin complicaciones</p>
+                        <p class="service-description">
+                            Pensado para emprendedores que venden productos. Tus clientes revisan fotos, precios y
+                            detalles desde su teléfono y te envían sus pedidos de forma simple, sin pasarelas
+                            complejas ni comisiones por venta.
+                        </p>
+                        <ul class="service-features">
+                            <li><i class="fas fa-check"></i> Catálogo ordenado con fotos y precios claros</li>
+                            <li><i class="fas fa-check"></i> Pedidos y consultas simples desde el celular</li>
+                            <li><i class="fas fa-check"></i> Fácil de actualizar y sin mensualidades altas</li>
+                        </ul>
+                        <a href="#contact" class="service-cta">
+                            Consultar esta opción <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </article>
+
+                    <!-- Servicio 3 -->
+                    <article class="service-card" data-aos="fade-up" data-aos-delay="200">
+                        <div class="category-icon">
+                            <i class="fas fa-sliders-h"></i>
+                        </div>
+                        <h3>Proyectos a Medida</h3>
+                        <p class="service-subtitle">Herramientas hechas según cómo trabajas</p>
+                        <p class="service-description">
+                            Para pymes y negocios que necesitan algo más específico: agenda de horas, registro de
+                            clientes, formularios especiales o sistemas propios para ordenar su operación diaria.
+                        </p>
+                        <ul class="service-features">
+                            <li><i class="fas fa-check"></i> Solución adaptada a tu forma de trabajar</li>
+                            <li><i class="fas fa-check"></i> Acompañamiento directo de inicio a fin</li>
+                            <li><i class="fas fa-check"></i> Explicaciones claras y sin tecnicismos</li>
+                        </ul>
+                        <a href="#contact" class="service-cta">
+                            Conversar mi idea <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </article>
+                </div>
+
+                <!-- Beneficios concretos -->
+                <div class="benefits-strip" data-aos="fade-up">
+                    <div class="benefit-item">
+                        <i class="fas fa-search"></i>
+                        <div>
+                            <h4>Visible en Google</h4>
+                            <p>Estructura pensada para que nuevos clientes puedan encontrarte.</p>
+                        </div>
+                    </div>
+                    <div class="benefit-item">
+                        <i class="fas fa-mobile-alt"></i>
+                        <div>
+                            <h4>Rápido en el celular</h4>
+                            <p>Carga veloz y lectura cómoda desde cualquier teléfono.</p>
+                        </div>
+                    </div>
+                    <div class="benefit-item">
+                        <i class="fas fa-wallet"></i>
+                        <div>
+                            <h4>Sin mensualidades costosas</h4>
+                            <p>Sitios livianos y fáciles de mantener a bajo costo.</p>
+                        </div>
+                    </div>
+                    <div class="benefit-item">
+                        <i class="fas fa-handshake"></i>
+                        <div>
+                            <h4>Trato directo</h4>
+                            <p>Hablas directo conmigo, sin intermediarios ni enredos.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section (Ejemplos reales) -->
+        <section id="projects" class="projects section">
+            <div class="container">
+                <div class="section-header" data-aos="fade-up">
+                    <p class="section-subtitle">Ejemplos reales</p>
+                    <h2 class="section-title">Trabajos realizados</h2>
+                    <p class="section-description">
+                        Algunos proyectos que muestran cómo ayudo a negocios y emprendimientos a presentarse mejor y
+                        organizar su trabajo en internet.
+                    </p>
+                </div>
+
+                <!-- Project Filter -->
+                <div class="project-filter" data-aos="fade-up">
+                    <button class="filter-btn active" data-filter="all">Todos</button>
+                    <button class="filter-btn" data-filter="catalogo">Tiendas y Catálogos</button>
+                    <button class="filter-btn" data-filter="negocio">Páginas de Negocio</button>
+                    <button class="filter-btn" data-filter="medida">Sistemas a Medida</button>
+                </div>
+
+                <div class="projects-grid">
+                    <!-- Project 1: Tienda de Productos Naturales -->
+                    <div class="project-card" data-category="catalogo" data-aos="fade-up">
+                        <div class="project-image">
+                            <img src="img/projects/tienda_online.png" alt="Tienda de Productos Naturales" loading="lazy"
+                                width="1882" height="945">
+                            <div class="project-overlay">
+                                <div class="project-links">
+                                    <a href="img/projects/tienda_online.png" class="project-link"
+                                        data-large="img/projects/tienda_online.png" onclick="openPreview(event)"
+                                        aria-label="Ampliar imagen de Tienda de Productos Naturales">
+                                        <i class="fas fa-expand-alt"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3>Tienda de Productos Naturales</h3>
+                            <p>Catálogo online claro y liviano para emprendimiento de productos naturales. Permite
+                                explorar cada producto desde el celular y enviar pedidos o consultas en pocos clics.</p>
+                            <div class="project-tags">
+                                <span class="tag">Catálogo online</span>
+                                <span class="tag">Pedidos simples</span>
+                                <span class="tag">Pensado para celular</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2: Studio Tatoo Ink -->
+                    <div class="project-card" data-category="negocio" data-aos="fade-up" data-aos-delay="100">
+                        <div class="project-image">
+                            <img src="img/projects/tatoo_ink.png" alt="Sitio web para Studio Tatoo Ink" loading="lazy"
+                                width="1883" height="859">
+                            <div class="project-overlay">
+                                <div class="project-links">
+                                    <a href="img/projects/tatoo_ink.png" class="project-link"
+                                        data-large="img/projects/tatoo_ink.png" onclick="openPreview(event)"
+                                        aria-label="Ampliar imagen de Studio Tatoo Ink">
+                                        <i class="fas fa-expand-alt"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3>Studio Tatoo Ink</h3>
+                            <p>Página de presentación para un estudio de tatuajes: muestra trabajos realizados,
+                                servicios disponibles y contacto directo para agendar horas.</p>
+                            <div class="project-tags">
+                                <span class="tag">Página de presentación</span>
+                                <span class="tag">Galería de trabajos</span>
+                                <span class="tag">Contacto directo</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 3: Sitio de Presentación Profesional -->
+                    <div class="project-card" data-category="negocio" data-aos="fade-up" data-aos-delay="200">
+                        <div class="project-image">
+                            <img src="img/projects/portfolio.png" alt="Sitio web de presentación profesional"
+                                loading="lazy" width="1884" height="881">
+                            <div class="project-overlay">
+                                <div class="project-links">
+                                    <a href="img/projects/portfolio.png" class="project-link"
+                                        data-large="img/projects/portfolio.png" onclick="openPreview(event)"
+                                        aria-label="Ampliar imagen de Sitio de Presentación">
+                                        <i class="fas fa-expand-alt"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3>Sitio de Presentación Profesional</h3>
+                            <p>Página liviana y moderna pensada para presentar servicios, generar confianza desde el
+                                primer vistazo y facilitar el contacto desde cualquier dispositivo.</p>
+                            <div class="project-tags">
+                                <span class="tag">Carga rápida</span>
+                                <span class="tag">Diseño adaptable</span>
+                                <span class="tag">Fácil de mantener</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 4: Gestión para Box de CrossFit -->
+                    <div class="project-card" data-category="medida" data-aos="fade-up" data-aos-delay="300">
+                        <div class="project-image">
+                            <img src="img/projects/crossfit-app.png" alt="Sistema de gestión para Box de CrossFit"
+                                loading="lazy" width="1857" height="871">
+                            <div class="project-overlay">
+                                <div class="project-links">
+                                    <a href="img/projects/crossfit-app.png" class="project-link"
+                                        data-large="img/projects/crossfit-app.png" onclick="openPreview(event)"
+                                        aria-label="Ampliar imagen de Gestión para Box de CrossFit">
+                                        <i class="fas fa-expand-alt"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3>Gestión para Box de CrossFit</h3>
+                            <p>Sistema a medida para organizar clases, alumnos y avances diarios de un centro de
+                                entrenamiento en un solo lugar, ahorrando tiempo administrativo.</p>
+                            <div class="project-tags">
+                                <span class="tag">Proyecto a medida</span>
+                                <span class="tag">Gestión de alumnos</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 5: Gestión de Equipo Deportivo -->
+                    <div class="project-card" data-category="medida" data-aos="fade-up" data-aos-delay="400">
+                        <div class="project-image">
+                            <img src="img/projects/Baloncestoteam.png" alt="Sistema de gestión para equipo deportivo"
+                                loading="lazy" width="1888" height="892">
+                            <div class="project-overlay">
+                                <div class="project-links">
+                                    <a href="img/projects/Baloncestoteam.png" class="project-link"
+                                        data-large="img/projects/Baloncestoteam.png" onclick="openPreview(event)"
+                                        aria-label="Ampliar imagen de Gestión de Equipo Deportivo">
+                                        <i class="fas fa-expand-alt"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3>Gestión de Equipo Deportivo</h3>
+                            <p>Herramienta práctica para administrar jugadores, partidos y estadísticas de un equipo sin
+                                depender de planillas dispersas ni perder información.</p>
+                            <div class="project-tags">
+                                <span class="tag">Proyecto a medida</span>
+                                <span class="tag">Control de registros</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 6: Plataforma de Encuestas -->
+                    <div class="project-card" data-category="medida" data-aos="fade-up" data-aos-delay="500">
+                        <div class="project-image">
+                            <img src="img/projects/encuestas_django.png" alt="Plataforma de Encuestas" loading="lazy"
+                                width="1918" height="894">
+                            <div class="project-overlay">
+                                <div class="project-links">
+                                    <a href="img/projects/encuestas_django.png" class="project-link"
+                                        data-large="img/projects/encuestas_django.png" onclick="openPreview(event)"
+                                        aria-label="Ampliar imagen de Plataforma de Encuestas">
+                                        <i class="fas fa-expand-alt"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3>Plataforma de Encuestas</h3>
+                            <p>Sistema simple para crear encuestas, recibir respuestas y ver resultados al instante,
+                                útil para conocer la opinión de clientes o comunidades.</p>
+                            <div class="project-tags">
+                                <span class="tag">Proyecto a medida</span>
+                                <span class="tag">Resultados en vivo</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Process Section (Cómo trabajamos juntos) -->
+        <section id="process" class="experience section section-dark">
+            <div class="container">
+                <div class="section-header" data-aos="fade-up">
+                    <p class="section-subtitle">Simple y ordenado</p>
+                    <h2 class="section-title">Cómo trabajamos juntos</h2>
+                    <p class="section-description">
+                        Un proceso claro en 4 pasos para que sepas siempre en qué etapa está tu página, sin enredos ni
+                        sorpresas.
+                    </p>
+                </div>
+
+                <div class="timeline" id="timeline">
+                    <!-- Haz de Luz Interactivo -->
+                    <div class="timeline-beam" id="timelineBeam" aria-hidden="true">
+                        <span class="beam-glow"></span>
+                    </div>
+
+                    <!-- Paso 1 -->
+                    <div class="timeline-item" data-aos="fade-up">
+                        <div class="timeline-icon">
+                            <i class="fas fa-comments"></i>
+                        </div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">Paso 1</span>
+                            <h3>Conversamos tu idea</h3>
+                            <h4>Sin compromiso ni tecnicismos</h4>
+                            <p>Me cuentas qué vendes o qué servicio ofreces, quiénes son tus clientes y qué te gustaría
+                                lograr con tu página web.</p>
+                        </div>
+                    </div>
+
+                    <!-- Paso 2 -->
+                    <div class="timeline-item" data-aos="fade-up" data-aos-delay="100">
+                        <div class="timeline-icon">
+                            <i class="fas fa-clipboard-list"></i>
+                        </div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">Paso 2</span>
+                            <h3>Definimos estructura y presupuesto</h3>
+                            <h4>Todo claro desde el principio</h4>
+                            <p>Acordamos qué secciones tendrá tu sitio, el estilo, el plazo de entrega y un valor claro
+                                antes de empezar, sin costos ocultos.</p>
+                        </div>
+                    </div>
+
+                    <!-- Paso 3 -->
+                    <div class="timeline-item" data-aos="fade-up" data-aos-delay="200">
+                        <div class="timeline-icon">
+                            <i class="fas fa-mobile-alt"></i>
+                        </div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">Paso 3</span>
+                            <h3>Construyo tu sitio y lo revisamos</h3>
+                            <h4>Avances reales desde tu celular</h4>
+                            <p>Te muestro cómo va quedando tu página para que la pruebes en tu teléfono y ajustemos
+                                textos, fotos o detalles hasta que quede como esperas.</p>
+                        </div>
+                    </div>
+
+                    <!-- Paso 4 -->
+                    <div class="timeline-item" data-aos="fade-up" data-aos-delay="300">
+                        <div class="timeline-icon">
+                            <i class="fas fa-rocket"></i>
+                        </div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">Paso 4</span>
+                            <h3>Publicación y acompañamiento</h3>
+                            <h4>Lista para recibir clientes</h4>
+                            <p>Dejo tu página publicada, rápida y lista para recibir consultas, y te acompaño para que
+                                puedas compartirla con tus clientes desde el primer día.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section (Sobre mí) -->
         <section id="about" class="about section">
             <div class="container">
                 <div class="section-header" data-aos="fade-up">
-                    <p class="section-subtitle">Conóceme</p>
-                    <h2 class="section-title">Sobre Mí</h2>
+                    <p class="section-subtitle">Quién está detrás</p>
+                    <h2 class="section-title">Sobre mí</h2>
                 </div>
                 <div class="about-content">
                     <div class="about-image" data-aos="fade-right">
-                        <video src="img/projects/jorgez-tech.mp4" autoplay loop muted playsinline
-                            title="Demostración visual de proyectos interactivos"></video>
+                        <video src="img/projects/jorgez-tech.mp4" poster="img/jorgez-tech.webp" autoplay loop muted
+                            playsinline preload="metadata"
+                            aria-label="Demostración visual de sitios web creados por Jorge Zuta">
+                            <track kind="captions"
+                                src="data:text/vtt;charset=utf-8,WEBVTT%0A%0A1%0A00:00:00.000%20--%3E%2000:00:10.000%0ADemostraci%C3%B3n%20de%20proyectos"
+                                srclang="es" label="Español" default>
+                        </video>
                         <div class="about-stats">
                             <div class="stat-item">
                                 <h3 class="stat-number" data-target="20">20+</h3>
@@ -163,23 +547,22 @@
                                 <p class="stat-label">Años Exp.</p>
                             </div>
                             <div class="stat-item">
-                                <h3 class="stat-number" data-target="6">6+</h3>
-                                <p class="stat-label">Clientes</p>
+                                <h3 class="stat-number" data-target="100" data-suffix="%">100%</h3>
+                                <p class="stat-label">Trato Directo</p>
                             </div>
                         </div>
                     </div>
                     <div class="about-text" data-aos="fade-left">
-                        <h3>Desarrollador Backend enfocado en APIs robustas, seguridad y calidad</h3>
+                        <h3>Hola, soy Jorge Zuta. Te acompaño a llevar tu negocio a internet sin complicaciones.</h3>
                         <p>
-                            Desarrollo soluciones backend y full stack con C#/.NET, Python (Django/FastAPI) y Node.js.
-                            Mi enfoque prioriza el diseño de arquitecturas desacopladas, la seguridad defensiva y la
-                            documentación técnica como parte integral del código.
+                            Vivo en Santiago de Chile y me dedico a crear sitios web y herramientas digitales para
+                            emprendedores y negocios locales. Mi foco es el orden, la claridad y que entiendas cada paso
+                            del proceso sin tener que saber de tecnología.
                         </p>
                         <p>
-                            Integro herramientas y agentes de IA (AI-Assisted Development) para acelerar flujos de
-                            trabajo, automatización de pruebas y refactorización continua. Mi trayectoria previa en
-                            entornos industriales de alta criticidad aporta resiliencia operativa y rigor metódico a
-                            cada entrega.
+                            Antes de dedicarme al desarrollo web trabajé en entornos donde el rigor y el cumplimiento
+                            eran clave; hoy aplico esa misma responsabilidad para entregar sitios rápidos, confiables y
+                            fáciles de mantener, con acompañamiento directo de principio a fin.
                         </p>
                         <div class="about-info">
                             <div class="info-item">
@@ -187,469 +570,35 @@
                                 <span>Santiago, Chile</span>
                             </div>
                             <div class="info-item">
-                                <i class="fas fa-envelope"></i>
-                                <span>jzuta309@gmail.com</span>
-                            </div>
-                            <div class="info-item">
-                                <i class="fas fa-graduation-cap"></i>
-                                <span>Desarrollador Backend - C#/.NET - Python/Django</span>
-                            </div>
-                            <div class="info-item">
-                                <i class="fas fa-briefcase"></i>
-                                <span>Disponible para proyectos</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Skills Section -->
-        <section id="skills" class="skills section section-dark">
-            <div class="container">
-                <div class="section-header" data-aos="fade-up">
-                    <p class="section-subtitle">Mi Arsenal</p>
-                    <h2 class="section-title">Habilidades & Tecnologías</h2>
-                </div>
-                <div class="skills-grid">
-                    <!-- Frontend -->
-                    <div class="skill-category" data-aos="fade-up" data-aos-delay="0">
-                        <div class="category-icon">
-                            <i class="fas fa-palette"></i>
-                        </div>
-                        <h3>Frontend</h3>
-                        <div class="skill-items">
-                            <div class="skill-item">
-                                <i class="fab fa-html5"></i>
-                                <span>HTML5</span>
-                            </div>
-                            <div class="skill-item">
-                                <i class="fab fa-css3-alt"></i>
-                                <span>CSS3</span>
-                            </div>
-                            <div class="skill-item">
-                                <i class="fab fa-js"></i>
-                                <span>JavaScript</span>
-                            </div>
-                            <div class="skill-item">
-                                <i class="fab fa-react"></i>
-                                <span>React</span>
-                            </div>
-                            <div class="skill-item">
-                                <i class="fab fa-vuejs"></i>
-                                <span>Vue.js</span>
-                            </div>
-                            <div class="skill-item">
-                                <i class="fab fa-bootstrap"></i>
-                                <span>Bootstrap</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Backend -->
-                    <div class="skill-category" data-aos="fade-up" data-aos-delay="100">
-                        <div class="category-icon">
-                            <i class="fas fa-server"></i>
-                        </div>
-                        <h3>Backend</h3>
-                        <div class="skill-items">
-                            <div class="skill-item">
-                                <i class="fas fa-code"></i>
-                                <span>C# / .NET</span>
-                            </div>
-                            <div class="skill-item">
-                                <i class="fab fa-python"></i>
-                                <span>Python / Django</span>
-                            </div>
-                            <div class="skill-item">
-                                <i class="fab fa-node"></i>
-                                <span>Node.js</span>
-                            </div>
-                            <div class="skill-item">
-                                <i class="fas fa-database"></i>
-                                <span>PostgreSQL</span>
-                            </div>
-                            <div class="skill-item">
-                                <i class="fas fa-database"></i>
-                                <span>MongoDB</span>
-                            </div>
-                            <div class="skill-item">
-                                <i class="fas fa-shield-alt"></i>
-                                <span>APIs REST</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Herramientas & IA -->
-                    <div class="skill-category" data-aos="fade-up" data-aos-delay="200">
-                        <div class="category-icon">
-                            <i class="fas fa-tools"></i>
-                        </div>
-                        <h3>Herramientas &amp; IA</h3>
-                        <div class="skill-items">
-                            <div class="skill-item">
-                                <i class="fab fa-git-alt"></i>
-                                <span>Git &amp; GitHub</span>
-                            </div>
-                            <div class="skill-item">
-                                <i class="fas fa-robot"></i>
-                                <span>AI Coding &amp; LLMs</span>
-                            </div>
-                            <div class="skill-item">
-                                <i class="fab fa-docker"></i>
-                                <span>Docker</span>
-                            </div>
-                            <div class="skill-item">
-                                <i class="fas fa-vial"></i>
-                                <span>Cypress / xUnit</span>
-                            </div>
-                            <div class="skill-item">
-                                <i class="fas fa-code"></i>
-                                <span>VS Code</span>
-                            </div>
-                            <div class="skill-item">
-                                <i class="fas fa-terminal"></i>
-                                <span>Terminal / CI</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Soft Skills -->
-                    <div class="skill-category" data-aos="fade-up" data-aos-delay="300">
-                        <div class="category-icon">
-                            <i class="fas fa-users"></i>
-                        </div>
-                        <h3>Soft Skills</h3>
-                        <div class="skill-items">
-                            <div class="skill-item">
-                                <i class="fas fa-lightbulb"></i>
-                                <span>Creatividad</span>
-                            </div>
-                            <div class="skill-item">
                                 <i class="fas fa-comments"></i>
-                                <span>Comunicación</span>
+                                <span>Atención cercana y directa</span>
                             </div>
-                            <div class="skill-item">
-                                <i class="fas fa-users-cog"></i>
-                                <span>Trabajo en Equipo</span>
+                            <div class="info-item">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Sin mensualidades costosas</span>
                             </div>
-                            <div class="skill-item">
-                                <i class="fas fa-clock"></i>
-                                <span>Gestión del Tiempo</span>
-                            </div>
-                            <div class="skill-item">
-                                <i class="fas fa-puzzle-piece"></i>
-                                <span>Resolución de Problemas</span>
-                            </div>
-                            <div class="skill-item">
-                                <i class="fas fa-book-reader"></i>
-                                <span>Autoaprendizaje</span>
+                            <div class="info-item">
+                                <i class="fas fa-calendar-check"></i>
+                                <span>Disponible para nuevos proyectos</span>
                             </div>
                         </div>
-                    </div>
-                </div>
-            </div>
-        </section>
 
-        <!-- Projects Section -->
-        <section id="projects" class="projects section">
-            <div class="container">
-                <div class="section-header" data-aos="fade-up">
-                    <p class="section-subtitle">Mi Trabajo</p>
-                    <h2 class="section-title">Proyectos Destacados</h2>
-                </div>
-
-                <!-- Project Filter -->
-                <div class="project-filter" data-aos="fade-up">
-                    <button class="filter-btn active" data-filter="all">Todos</button>
-                    <button class="filter-btn" data-filter="web">Web Apps</button>
-                    <button class="filter-btn" data-filter="mobile">Mobile</button>
-                    <button class="filter-btn" data-filter="design">Diseño</button>
-                </div>
-
-                <div class="projects-grid">
-                    <!-- Project 1 -->
-                    <div class="project-card" data-category="web" data-aos="fade-up">
-                        <div class="project-image">
-                            <img src="img/projects/encuestas_django.png" alt="Proyecto 1" loading="lazy" width="1918"
-                                height="894">
-                            <div class="project-overlay">
-                                <div class="project-links">
-                                    <a href="img/projects/encuestas_django.png" class="project-link"
-                                        data-large="img/projects/encuestas_django.png" onclick="openPreview(event)"
-                                        aria-label="Ampliar imagen">
-                                        <i class="fas fa-external-link-alt"></i>
-                                    </a>
-                                    <a href="https://github.com/Jorgez-tech/encuestas" class="project-link"
-                                        target="_blank" rel="noopener noreferrer"
-                                        aria-label="Abrir repositorio en GitHub">
-                                        <i class="fab fa-github"></i>
-                                    </a>
-                                </div>
+                        <!-- Perfil técnico en segundo plano -->
+                        <div class="about-tech-note">
+                            <p>¿Buscas mi perfil técnico o experiencia en desarrollo de software?</p>
+                            <div class="about-tech-links">
+                                <a href="docs/CV%20-%20Jorge%20Zuta%20_%20Backend%20%26%20Full%20Stack%20Developer.pdf"
+                                    download="CV - Jorge Zuta _ Backend &amp; Full Stack Developer.pdf">
+                                    <i class="fas fa-file-pdf"></i> Descargar CV
+                                </a>
+                                <a href="https://github.com/jorgez-tech" target="_blank" rel="noopener noreferrer">
+                                    <i class="fab fa-github"></i> GitHub
+                                </a>
+                                <a href="https://www.linkedin.com/in/jorge-zuta-23b380152/" target="_blank"
+                                    rel="noopener noreferrer">
+                                    <i class="fab fa-linkedin"></i> LinkedIn
+                                </a>
                             </div>
-                        </div>
-                        <div class="project-content">
-                            <h3>Encuestas Django</h3>
-                            <p>Plataforma de encuestas con autenticación, creación de encuestas, votación y resultados
-                                en tiempo real.</p>
-                            <div class="project-tags">
-                                <span class="tag">Django</span>
-                                <span class="tag">Python</span>
-                                <span class="tag">PostgreSQL</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Project 2 -->
-                    <div class="project-card" data-category="mobile" data-aos="fade-up" data-aos-delay="100">
-                        <div class="project-image">
-                            <img src="img/projects/Baloncestoteam.png" alt="Proyecto 2" loading="lazy" width="1888"
-                                height="892">
-                            <div class="project-overlay">
-                                <div class="project-links">
-                                    <a href="img/projects/Baloncestoteam.png" class="project-link"
-                                        data-large="img/projects/Baloncestoteam.png" onclick="openPreview(event)"
-                                        aria-label="Ampliar imagen">
-                                        <i class="fas fa-external-link-alt"></i>
-                                    </a>
-                                    <a href="https://github.com/jorgez-tech/Baloncestoteam" class="project-link"
-                                        target="_blank" rel="noopener noreferrer"
-                                        aria-label="Abrir repositorio en GitHub">
-                                        <i class="fab fa-github"></i>
-                                    </a>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="project-content">
-                            <h3>Baloncestoteam</h3>
-                            <p>Aplicación para la gestión integral de un equipo de baloncesto: administración de
-                                jugadores y estadísticas de partidos.</p>
-                            <div class="project-tags">
-                                <span class="tag">React</span>
-                                <span class="tag">Node.js + Express</span>
-                                <span class="tag">MongoDB</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Project 3 -->
-                    <div class="project-card" data-category="web" data-aos="fade-up" data-aos-delay="200">
-                        <div class="project-image">
-                            <img src="img/projects/crossfit-app.png" alt="Proyecto 3" loading="lazy" width="1857"
-                                height="871">
-                            <div class="project-overlay">
-                                <div class="project-links">
-                                    <a href="img/projects/crossfit-app.png" class="project-link"
-                                        data-large="img/projects/crossfit-app.png" onclick="openPreview(event)"
-                                        aria-label="Ampliar imagen CrossFit App">
-                                        <i class="fas fa-external-link-alt"></i>
-                                    </a>
-                                    <a href="https://github.com/Jorgez-tech/crossfit-app" class="project-link"
-                                        target="_blank" rel="noopener noreferrer"
-                                        aria-label="Abrir repositorio en GitHub">
-                                        <i class="fab fa-github"></i>
-                                    </a>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="project-content">
-                            <h3>CrossFit App</h3>
-                            <p>Plataforma full-stack para la gestión de entrenamientos, miembros y records en un box de
-                                CrossFit.</p>
-                            <div class="project-tags">
-                                <span class="tag">Express.js</span>
-                                <span class="tag">Vue.js</span>
-                                <span class="tag">SQLite</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Project 4 -->
-                    <div class="project-card" data-category="design" data-aos="fade-up" data-aos-delay="300">
-                        <div class="project-image">
-                            <img src="img/projects/portfolio.png" alt="Proyecto 4" loading="lazy" width="1884"
-                                height="881">
-                            <div class="project-overlay">
-                                <div class="project-links">
-                                    <a href="img/projects/portfolio.png" class="project-link"
-                                        data-large="img/projects/portfolio.png" onclick="openPreview(event)"
-                                        aria-label="Ampliar imagen">
-                                        <i class="fas fa-external-link-alt"></i>
-                                    </a>
-                                    <a href="https://github.com/jorgez-tech/" class="project-link" target="_blank"
-                                        rel="noopener noreferrer" aria-label="Abrir repositorio en GitHub">
-                                        <i class="fab fa-github"></i>
-                                    </a>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="project-content">
-                            <h3>Portfolio Website</h3>
-                            <p>Sitio web portfolio moderno y responsivo con animaciones suaves y diseño minimalista.</p>
-                            <div class="project-tags">
-                                <span class="tag">HTML5</span>
-                                <span class="tag">CSS3</span>
-                                <span class="tag">JavaScript</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Project 5 -->
-                    <div class="project-card" data-category="web" data-aos="fade-up" data-aos-delay="400">
-                        <div class="project-image">
-                            <img src="img/projects/tienda_online.png" alt="Proyecto 5" loading="lazy" width="1882"
-                                height="945">
-                            <div class="project-overlay">
-                                <div class="project-links">
-                                    <a href="img/projects/tienda_online.png" class="project-link"
-                                        data-large="img/projects/tienda_online.png" onclick="openPreview(event)"
-                                        aria-label="Ampliar imagen">
-                                        <i class="fas fa-external-link-alt"></i>
-                                    </a>
-                                    <a href="https://github.com/jorgez-tech/" class="project-link" target="_blank"
-                                        rel="noopener noreferrer" aria-label="Abrir repositorio en GitHub">
-                                        <i class="fab fa-github"></i>
-                                    </a>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="project-content">
-                            <h3>Tienda Online</h3>
-                            <p>Plataforma de comercio electrónico con carrito de compras, sistema de pago y gestión de
-                                inventario.</p>
-                            <div class="project-tags">
-                                <span class="tag">Api Python</span>
-                                <span class="tag">Angular</span>
-                                <span class="tag">SQLite</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Project 6 -->
-                    <div class="project-card" data-category="mobile" data-aos="fade-up" data-aos-delay="500">
-                        <div class="project-image">
-                            <img src="img/projects/tatoo_ink.png" alt="Proyecto 6" loading="lazy" width="1883"
-                                height="859">
-                            <div class="project-overlay">
-                                <div class="project-links">
-                                    <a href="img/projects/tatoo_ink.png" class="project-link"
-                                        data-large="img/projects/tatoo_ink.png" onclick="openPreview(event)"
-                                        aria-label="Ampliar imagen Studio Tatoo Ink">
-                                        <i class="fas fa-external-link-alt"></i>
-                                    </a>
-                                    <a href="https://github.com/Jorgez-tech/Tatoo_ink" class="project-link"
-                                        target="_blank" rel="noopener noreferrer"
-                                        aria-label="Repositorio de Studio Tatoo Ink en GitHub">
-                                        <i class="fab fa-github"></i>
-                                    </a>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="project-content">
-                            <h3>Studio Tatoo Ink</h3>
-                            <p>Sitio web para estudio de tatuajes con información de servicios, galería y contacto.</p>
-                            <div class="project-tags">
-                                <span class="tag">TypeScript</span>
-                                <span class="tag">React</span>
-                                <span class="tag">Tailwind CSS</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Experience Section -->
-        <section id="experience" class="experience section section-dark">
-            <div class="container">
-                <div class="section-header" data-aos="fade-up">
-                    <p class="section-subtitle">Mi Trayectoria</p>
-                    <h2 class="section-title">Experiencia & Educación</h2>
-                </div>
-
-                <div class="timeline" id="timeline">
-                    <!-- Haz de Luz Láser Interactivo (Opción A - Tech Azul Cobalto) -->
-                    <div class="timeline-beam" id="timelineBeam" aria-hidden="true">
-                        <span class="beam-glow"></span>
-                    </div>
-
-                    <!-- Experience Item 1 (Intelsoft SpA) -->
-                    <div class="timeline-item" data-aos="fade-up">
-                        <div class="timeline-icon">
-                            <i class="fas fa-briefcase"></i>
-                        </div>
-                        <div class="timeline-content">
-                            <span class="timeline-date">Jul 2026 – Sep 2026</span>
-                            <h3>Desarrollo de Software Full-Stack</h3>
-                            <h4>Intelsoft SpA — Plataformas E-commerce & Soporte</h4>
-                            <p>Blindaje de seguridad y desarrollo de arquitectura desacoplada para plataformas de
-                                comercio electrónico y soporte.</p>
-                            <ul>
-                                <li><strong>Seguridad & Auth:</strong> Migración a cookies HttpOnly seguras, flujo OTP
-                                    en 3 pasos y rate-limiting.</li>
-                                <li><strong>FSM de Órdenes:</strong> Máquina de estados (10 estados) con reserva atómica
-                                    de stock y comprobantes PDF.</li>
-                                <li><strong>Arquitectura & QA:</strong> Persistencia en TypeORM/MongoDB (ADRs) y suite
-                                    Cypress E2E aprobada al 100%.</li>
-                            </ul>
-                        </div>
-                    </div>
-
-                    <!-- Experience Item 2 (Backend .NET 8) -->
-                    <div class="timeline-item" data-aos="fade-up" data-aos-delay="100">
-                        <div class="timeline-icon">
-                            <i class="fas fa-server"></i>
-                        </div>
-                        <div class="timeline-content">
-                            <span class="timeline-date">2025 – 2026</span>
-                            <h3>Arquitectura Backend & APIs REST</h3>
-                            <h4>Tatoo_ink & Servicios Escalables (.NET 8 · C#)</h4>
-                            <p>Diseño e implementación de servicios backend modulares bajo principios de arquitectura
-                                limpia y defensas OWASP.</p>
-                            <ul>
-                                <li>Servicios ASP.NET Core con pruebas unitarias y de integración en xUnit.</li>
-                                <li>Rate-limiting, middlewares personalizados y validación estricta de payloads.</li>
-                                <li>Documentación corporativa OpenAPI / Swagger y despliegue modular.</li>
-                            </ul>
-                        </div>
-                    </div>
-
-                    <!-- Experience Item 3 (Full Stack & DevOps) -->
-                    <div class="timeline-item" data-aos="fade-up" data-aos-delay="200">
-                        <div class="timeline-icon">
-                            <i class="fas fa-layer-group"></i>
-                        </div>
-                        <div class="timeline-content">
-                            <span class="timeline-date">2024 – 2025</span>
-                            <h3>Desarrollador Full Stack</h3>
-                            <h4>Angular Shop Template & Baloncestoteam</h4>
-                            <p>Creación de aplicaciones web completas listas para producción, con enfoque en componentes
-                                reactivos y contenedorización.</p>
-                            <ul>
-                                <li>Frontend reactivo en Angular 17 / TypeScript integrado a APIs en FastAPI y Node.js.
-                                </li>
-                                <li>Contenedorización con Docker Compose, Nginx SSL y CI/CD con GitHub Actions.</li>
-                                <li>Integración con pasarelas de pago (Mercado Pago / Webpay) y gestión de roles.</li>
-                            </ul>
-                        </div>
-                    </div>
-
-                    <!-- Experience Item 4 (Educación & Continuidad) -->
-                    <div class="timeline-item" data-aos="fade-up" data-aos-delay="300">
-                        <div class="timeline-icon">
-                            <i class="fas fa-graduation-cap"></i>
-                        </div>
-                        <div class="timeline-content">
-                            <span class="timeline-date">2024 – 2026</span>
-                            <h3>Técnico Universitario en Programación</h3>
-                            <h4>Universidad Mayor — Santiago, Chile</h4>
-                            <p>Formación profesional en ingeniería de software, patrones de diseño, bases de datos y
-                                ciberseguridad aplicada.</p>
-                            <ul>
-                                <li>Práctica profesional de ingeniería concluida con distinción.</li>
-                                <li>Bases sólidas en C#, Python, SQL (PostgreSQL), estructuras de datos y Git.</li>
-                                <li>Continuidad académica proyectada hacia Ingeniería en Ciberseguridad (2027).</li>
-                            </ul>
                         </div>
                     </div>
                 </div>
@@ -657,13 +606,14 @@
         </section>
 
         <!-- Contact Section -->
-        <section id="contact" class="contact section">
+        <section id="contact" class="contact section section-dark">
             <div class="container">
                 <div class="section-header" data-aos="fade-up">
-                    <p class="section-subtitle">Hablemos</p>
-                    <h2 class="section-title">Contáctame</h2>
+                    <p class="section-subtitle">Hablemos sin compromiso</p>
+                    <h2 class="section-title">¿Listo para darle presencia a tu negocio?</h2>
                     <p class="section-description">
-                        ¿Tienes un proyecto en mente? ¿Quieres colaborar? ¡Estoy disponible!
+                        Cuéntame brevemente qué hace tu negocio y qué te gustaría lograr. Te respondo a la brevedad con
+                        opciones claras.
                     </p>
                 </div>
 
@@ -672,59 +622,50 @@
                     <div class="contact-info" data-aos="fade-right">
                         <div class="contact-item">
                             <div class="contact-icon">
-                                <i class="fas fa-map-marker-alt"></i>
-                            </div>
-                            <div class="contact-details">
-                                <h3>Ubicación</h3>
-                                <p>Santiago, Chile</p>
-                            </div>
-                        </div>
-
-                        <div class="contact-item">
-                            <div class="contact-icon">
                                 <i class="fas fa-envelope"></i>
                             </div>
                             <div class="contact-details">
-                                <h3>Email</h3>
+                                <h3>Correo electrónico</h3>
                                 <p>jzuta309@gmail.com</p>
                             </div>
                         </div>
 
                         <div class="contact-item">
-                            <div class="contact-icon">
-                                <i class="fas fa-phone"></i>
+                            <div class="contact-icon contact-icon-whatsapp">
+                                <i class="fab fa-whatsapp"></i>
                             </div>
                             <div class="contact-details">
-                                <h3>Teléfono</h3>
-                                <p>+569 9225 1118</p>
+                                <h3>Teléfono / WhatsApp</h3>
+                                <p><a href="https://wa.me/56992251118?text=Hola%20Jorge,%20vi%20tu%20p%C3%A1gina%20y%20me%20gustar%C3%ADa%20conversar%20sobre%20un%20sitio%20web%20para%20mi%20negocio."
+                                        target="_blank" rel="noopener noreferrer"
+                                        aria-label="Contactar a Jorge Zuta por WhatsApp"
+                                        style="color: inherit; text-decoration: none;">+56 9 9225 1118</a></p>
                             </div>
                         </div>
 
                         <div class="contact-item">
                             <div class="contact-icon">
-                                <i class="fab fa-whatsapp"></i>
+                                <i class="fas fa-map-marker-alt"></i>
                             </div>
                             <div class="contact-details">
-                                <h3>WhatsApp</h3>
-                                <p><a href="https://wa.me/56992251118?text=Hola%20Jorge,%20vi%20tu%20perfil%20profesional%20y%20me%20gustar%C3%ADa%20conversar."
-                                        target="_blank" rel="noopener noreferrer"
-                                        style="color: inherit; text-decoration: none;">+56 9 9225 1118 (Chat
-                                        directo)</a></p>
+                                <h3>Ubicación</h3>
+                                <p>Santiago, Chile (Trabajo con negocios de todo el país)</p>
                             </div>
                         </div>
 
                         <div class="contact-social">
-                            <h3>Sígueme en</h3>
+                            <h3>También puedes encontrarme en</h3>
                             <div class="social-links">
-                                <a href="https://github.com/jorgez-tech" target="_blank" rel="noopener noreferrer"
-                                    aria-label="GitHub"><i class="fab fa-github"></i></a>
-                                <a href="https://www.linkedin.com/in/jorge-zuta-23b380152/" target="_blank"
-                                    rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
-                                <a href="https://wa.me/56992251118?text=Hola%20Jorge,%20vi%20tu%20perfil%20profesional%20y%20me%20gustar%C3%ADa%20conversar."
-                                    target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i
-                                        class="fab fa-whatsapp"></i></a>
+                                <a href="https://wa.me/56992251118?text=Hola%20Jorge,%20vi%20tu%20p%C3%A1gina%20y%20me%20gustar%C3%ADa%20conversar%20sobre%20un%20sitio%20web%20para%20mi%20negocio."
+                                    target="_blank" rel="noopener noreferrer"
+                                    aria-label="Contactar a Jorge Zuta por WhatsApp"><i class="fab fa-whatsapp"></i></a>
                                 <a href="https://www.instagram.com/jorgezuta/" target="_blank" rel="noopener noreferrer"
-                                    aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                                    aria-label="Perfil de Instagram de Jorge Zuta"><i class="fab fa-instagram"></i></a>
+                                <a href="https://www.linkedin.com/in/jorge-zuta-23b380152/" target="_blank"
+                                    rel="noopener noreferrer" aria-label="Perfil de LinkedIn de Jorge Zuta"><i
+                                        class="fab fa-linkedin"></i></a>
+                                <a href="https://github.com/jorgez-tech" target="_blank" rel="noopener noreferrer"
+                                    aria-label="Perfil de GitHub de Jorge Zuta"><i class="fab fa-github"></i></a>
                             </div>
                         </div>
                     </div>
@@ -735,28 +676,28 @@
                         <div class="form-group">
                             <input type="text" id="name" name="name" placeholder="" required minlength="3"
                                 autocomplete="name" aria-required="true" aria-describedby="nameFeedback">
-                            <label for="name">Nombre completo</label>
+                            <label for="name">Tu nombre</label>
                             <span class="form-feedback" id="nameFeedback" aria-live="polite"></span>
                         </div>
 
                         <div class="form-group">
                             <input type="email" id="email" name="email" placeholder="" required autocomplete="email"
                                 aria-required="true" aria-describedby="emailFeedback">
-                            <label for="email">Correo electrónico</label>
+                            <label for="email">Tu correo electrónico</label>
                             <span class="form-feedback" id="emailFeedback" aria-live="polite"></span>
                         </div>
 
                         <div class="form-group">
                             <input type="text" id="subject" name="_subject" placeholder="" required minlength="4"
                                 aria-required="true" aria-describedby="subjectFeedback">
-                            <label for="subject">Asunto</label>
+                            <label for="subject">¿Qué necesitas? (Ej: Catálogo o página para mi negocio)</label>
                             <span class="form-feedback" id="subjectFeedback" aria-live="polite"></span>
                         </div>
 
                         <div class="form-group">
                             <textarea id="message" name="message" rows="5" placeholder="" required minlength="10"
                                 aria-required="true" aria-describedby="messageFeedback"></textarea>
-                            <label for="message">Mensaje</label>
+                            <label for="message">Cuéntame brevemente sobre tu negocio o idea</label>
                             <span class="form-feedback" id="messageFeedback" aria-live="polite"></span>
                         </div>
 
@@ -767,7 +708,7 @@
                         <input type="hidden" name="_captcha" value="false">
 
                         <button type="submit" class="btn btn-primary btn-block" id="submitBtn">
-                            <i class="fas fa-paper-plane"></i> Enviar Mensaje
+                            <i class="fas fa-paper-plane"></i> Enviar consulta
                         </button>
 
                         <div class="form-message" id="formMessage" role="status" aria-live="polite"></div>
@@ -783,29 +724,33 @@
             <div class="footer-content">
                 <div class="footer-brand">
                     <div class="footer-brand-header">
-                        <img src="img/logo2.png" alt="Jorge Zuta" class="footer-logo" width="40" height="40">
-                        <h3>&lt; Jorge Zuta /&gt;</h3>
+                        <picture>
+                            <source srcset="img/logo2.webp" type="image/webp">
+                            <img src="img/logo2.png" alt="Jorge Zuta" class="footer-logo" width="40" height="40">
+                        </picture>
+                        <h3>Jorge Zuta</h3>
                     </div>
-                    <p>Construyendo el futuro, una línea de código a la vez.</p>
+                    <p>Sitios web claros, rápidos y pensados para hacer crecer tu negocio.</p>
                 </div>
                 <div class="footer-links">
-                    <h4>Enlaces Rápidos</h4>
+                    <h4>Enlaces rápidos</h4>
                     <ul>
                         <li><a href="#home">Inicio</a></li>
-                        <li><a href="#about">Sobre Mí</a></li>
-                        <li><a href="#projects">Proyectos</a></li>
+                        <li><a href="#services">Qué ofrezco</a></li>
+                        <li><a href="#projects">Ejemplos</a></li>
+                        <li><a href="#about">Sobre mí</a></li>
                         <li><a href="#contact">Contacto</a></li>
                     </ul>
                 </div>
                 <div class="footer-contact">
-                    <h4>Contacto</h4>
+                    <h4>Contacto directo</h4>
+                    <p><i class="fab fa-whatsapp"></i> +56 9 9225 1118</p>
                     <p><i class="fas fa-envelope"></i> jzuta309@gmail.com</p>
-                    <p><i class="fas fa-phone"></i> +569 9225 1118</p>
                 </div>
             </div>
             <div class="footer-bottom">
                 <p>&copy; <span id="currentYear">2026</span> Jorge Zuta. Todos los derechos reservados.</p>
-                <p>Desarrollado por jorgez-tech</p>
+                <p>Santiago, Chile</p>
             </div>
         </div>
     </footer>
@@ -826,8 +771,8 @@
     </div>
 
     <!-- Custom JavaScript (100% Nativo) -->
-    <script src="js/animations.js?v=1.2"></script>
-    <script src="js/main.js?v=1.2"></script>
+    <script src="js/animations.js?v=1.3"></script>
+    <script src="js/main.js?v=1.3"></script>
 </body>
 
 </html>

@@ -204,11 +204,10 @@ function initTypingEffect() {
     if (!typingText) return;
 
     const texts = [
-        'Desarrollador Backend',
-        'C#/.NET Developer',
-        'Python & Django Developer',
-        'Diseño de sistemas claros',
-        'Aprendizaje continuo'
+        'Tu negocio visible en Google',
+        'Sitios rápidos que cargan bien en el celular',
+        'Diseño claro pensado para tus clientes',
+        'Sin mensualidades costosas de mantención'
     ];
 
     let textIndex = 0;
@@ -256,17 +255,20 @@ function initCounters() {
         if (hasRun) return;
 
         counters.forEach(counter => {
-            const target = parseInt(counter.getAttribute('data-target'));
-            const increment = target / speed;
+            const target = parseInt(counter.getAttribute('data-target'), 10);
+            const suffix = counter.getAttribute('data-suffix') !== null
+                ? counter.getAttribute('data-suffix')
+                : '+';
+            const increment = Math.max(1, target / speed);
+            let current = 0;
 
             const updateCount = () => {
-                const count = parseInt(counter.textContent);
-
-                if (count < target) {
-                    counter.textContent = Math.ceil(count + increment);
-                    setTimeout(updateCount, 10);
+                if (current < target) {
+                    current = Math.min(target, Math.ceil(current + increment));
+                    counter.textContent = current + suffix;
+                    setTimeout(updateCount, 15);
                 } else {
-                    counter.textContent = target + '+';
+                    counter.textContent = target + suffix;
                 }
             };
 
